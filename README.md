@@ -11,7 +11,7 @@
 
 To perform Hough Transform on an image using OpenCV and Python for detecting lines in the image.
 
-## Software Required
+## Software Required 
 
 - Anaconda - Python 3.7
 - OpenCV
